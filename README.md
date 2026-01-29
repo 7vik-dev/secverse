@@ -1,10 +1,5 @@
 # APKdevastate
 
-![Repo Size](https://img.shields.io/github/repo-size/rafigk2v9c/APKdevastate)
-![Stars](https://img.shields.io/github/stars/rafigk2v9c/APKdevastate?style=social)
-![Forks](https://img.shields.io/github/forks/rafigk2v9c/APKdevastate?style=social)
-![Issues](https://img.shields.io/github/issues/rafigk2v9c/APKdevastate)
-
 
 <p align="center">
   <img src="https://github.com/rafigk2v9c/APKdevastate/blob/master/ss/fireandroid.gif?raw=true" alt="APKdevastate Banner" width="200"/>
@@ -76,3 +71,4 @@ https://github.com/rafigk2v9c/APKdevastate/releases/tag/APKdevastatev1.5
 ```
 
 [Read More.](https://rafigk2v9c.github.io/posts/apkdevastaten)
+
